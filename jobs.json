@@ -1,20 +1,145 @@
 [
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/inginer-ofertare-instalatii_bucuresti_5521/",
-    "title": "inginer ofertare instalații",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://saidel.ro/cariere/inginer-proiectare-geotehnica-si-sau-structuri",
+    "title": "Inginer proiectare geotehnică și/sau structuri",
+    "company": "SAIDEL ENGINEERING S.A.",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-28T22:35:52.194Z",
+    "date": "2026-11-29T21:16:40.507Z",
     "status": "scraped",
     "tags": [
-      "alimentare apa",
-      "canalizari"
+      "geotehnica",
+      "fundatii"
+    ],
+    "matchPercentage": 92,
+    "reason": "Proiectarea geotehnică și structurală cu calcul de tasare, stabilitate și rezistență este perfect aliniată, iar experiența e doar avantaj."
+  },
+  {
+    "url": "https://simtel.ro/cariere/inginer-proiectare-civila-mecanica-ofertare",
+    "title": "Inginer Proiectare Civila / Mecanica – Ofertare",
+    "company": "SIMTEL GRUP SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.535Z",
+    "status": "scraped",
+    "tags": [
+      "fundatii",
+      "seismic"
+    ],
+    "matchPercentage": 90,
+    "reason": "Proiectarea civilă cu fundații, studii geotehnice, calcul seismic, drenaj și desen CAD folosește direct competențele mele, fără cerință de senioritate."
+  },
+  {
+    "url": "https://elipsoid.ro/all-careers/tehnician-topograf",
+    "title": "Tehnician topograf",
+    "company": "ELIPSOID SRL",
+    "location": [
+      "Galați",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.531Z",
+    "status": "scraped",
+    "tags": [
+      "topografie",
+      "cadastru"
     ],
     "matchPercentage": 85,
-    "reason": "Departamentul Construcții și cerința de studii în instalații pentru construcții folosesc direct competențele de alimentare cu apă și canalizare la nivel entry-level."
+    "reason": "Poziție de inginer geodez/topograf deschisă și celor cu studii de specialitate și dorință de dezvoltare, fără cerință de experiență."
+  },
+  {
+    "url": "https://viarom.ro/job/topograf-agentia-iasi",
+    "title": "TOPOGRAF - AGENȚIA IAȘI",
+    "company": "VIAROM CONSTRUCT SRL",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.544Z",
+    "status": "scraped",
+    "tags": [
+      "topografie",
+      "masuratori"
+    ],
+    "matchPercentage": 85,
+    "reason": "Post de topograf în infrastructură rutieră, domeniu care folosește direct măsurătorile terenului."
+  },
+  {
+    "url": "https://kellergeotehnica.ro/cariere/roluri/inginerie",
+    "title": "Inginerie",
+    "company": "KELLER GEOTEHNICA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "geotehnica",
+      "stabilitate"
+    ],
+    "matchPercentage": 85,
+    "reason": "Proiectare geotehnică, asistență la licitații și inspecții pe șantier, fără cerință de senioritate."
+  },
+  {
+    "url": "https://www.kellergeotehnica.ro/cariere/roluri/inginerie",
+    "title": "Inginerie",
+    "company": "KELLER GEOTEHNICA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "geotehnica",
+      "stabilitate"
+    ],
+    "matchPercentage": 85,
+    "reason": "Proiectare geotehnică, asistență la licitații și inspecții pe șantier, fără cerință de senioritate."
+  },
+  {
+    "url": "https://www.erbasu.ro/job/inginer-structuri-analiza-si-integrare-tehnica",
+    "title": "INGINER STRUCTURI – ANALIZA SI INTEGRARE TEHNICA - Construcții Erbașu",
+    "company": "ERBASU EDIL CONSTRUCT SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.080Z",
+    "status": "scraped",
+    "tags": [
+      "structuri beton",
+      "calcul rezistenta"
+    ],
+    "matchPercentage": 85,
+    "reason": "Postul de inginer structurist vizează direct proiectarea structurilor de rezistență, iar experiența practică cerută nu depășește nivelul mid."
+  },
+  {
+    "url": "https://tadeco.ro/cariere/coordonator-proiectare-inginer-proiectant",
+    "title": "Coordonator proiectare/Inginer proiectant",
+    "company": "TADECO CONSULTING S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.564Z",
+    "status": "scraped",
+    "tags": [
+      "canalizari",
+      "alimentare apa"
+    ],
+    "matchPercentage": 84,
+    "reason": "Domeniul alimentărilor cu apă, canalizărilor și ingineriei hidraulice și cerințele AutoCAD/Canalis-Hydra corespund competențelor mele."
   }
 ]

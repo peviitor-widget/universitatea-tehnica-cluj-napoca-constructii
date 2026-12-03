@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://saidel.ro/cariere/inginer-proiectare-geotehnica-si-sau-structuri",
-    "title": "Inginer proiectare geotehnică și/sau structuri",
-    "company": "SAIDEL ENGINEERING S.A.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.507Z",
-    "status": "scraped",
-    "tags": [
-      "geotehnica",
-      "structuri"
-    ],
-    "matchPercentage": 88,
-    "reason": "Proiectare geotehnica si structuri pentru absolventi, potrivire directa pe profil."
-  },
-  {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
     "title": "Inginer Proiectare Constructii",
     "company": "ELECTROGRUP SA",
@@ -26,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T23:35:49Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
       "beton armat",
       "proiectare structuri"
     ],
-    "matchPercentage": 86,
-    "reason": "Proiectarea fundatiilor si structurilor din beton armat corespunde direct competentelor de proiectare structurala."
+    "matchPercentage": 90,
+    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
@@ -44,32 +26,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T23:35:49Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
       "beton armat",
       "proiectare structuri"
     ],
-    "matchPercentage": 86,
-    "reason": "Proiectarea fundatiilor si structurilor din beton armat corespunde direct competentelor de proiectare structurala."
+    "matchPercentage": 90,
+    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor."
   },
   {
-    "url": "https://www.erbasu.ro/job/inginer-structuri-analiza-si-integrare-tehnica",
-    "title": "INGINER STRUCTURI – ANALIZA SI INTEGRARE TEHNICA - Construcții Erbașu",
-    "company": "ERBASU EDIL CONSTRUCT SA",
+    "url": "https://www.erbasu.ro/job/inginer-civile-junior",
+    "title": "INGINER CONSTRUCȚII CIVILE JUNIOR",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
     "location": [
-      "București",
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T14:31:25.635Z",
+    "status": "scraped",
+    "tags": [
+      "constructii civile",
+      "devize"
+    ],
+    "matchPercentage": 88,
+    "reason": "Poziție junior explicită pentru construcții civile, cu activități de execuție, ofertare, decontare sau calitate."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
+    "title": "Inginer Constructii Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.080Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
-      "structuri beton",
-      "rezistenta"
+      "constructii civile",
+      "organizare santier"
     ],
-    "matchPercentage": 86,
-    "reason": "Inginer structurist cu analiză și proiectare de structuri de rezistență, direct relevant pentru beton armat și calcul de rezistență."
+    "matchPercentage": 85,
+    "reason": "Inginer constructii civile cu verificare proiecte, solutii constructive si urmarirea executiei pe santier."
   },
   {
     "url": "https://simtel.ro/cariere/inginer-proiectare-civila-mecanica-ofertare",
@@ -84,10 +83,187 @@
     "status": "scraped",
     "tags": [
       "fundatii",
-      "proiectare structuri"
+      "geotehnica"
     ],
     "matchPercentage": 85,
-    "reason": "Proiectare civila cu fundatii, structuri, drumuri si drenaj, direct pe competentele tale."
+    "reason": "Proiectare civila cu fundatii, geotehnica, topografie, drenaj si structuri metalice."
+  },
+  {
+    "url": "https://saidel.ro/cariere/inginer-proiectare-geotehnica-si-sau-structuri",
+    "title": "Inginer proiectare geotehnică și/sau structuri",
+    "company": "SAIDEL ENGINEERING S.A.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.507Z",
+    "status": "scraped",
+    "tags": [
+      "geotehnică",
+      "proiectare structurală"
+    ],
+    "matchPercentage": 85,
+    "reason": "Rol de proiectare geotehnică și structurală, potrivit pentru absolvent de construcții cu competențe în fundații și calcul structural."
+  },
+  {
+    "url": "https://www.erbasu.ro/job/inginer-constructii-executie",
+    "title": "INGINER CONSTRUCTII - EXECUTIE - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T14:31:25.635Z",
+    "status": "scraped",
+    "tags": [
+      "executie constructii",
+      "organizare santier"
+    ],
+    "matchPercentage": 82,
+    "reason": "Execuția lucrărilor de construcții este direct relevantă, iar poziția este deschisă și începătorilor."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/asistent-project-manager-constructii-industriale-bucuresti",
+    "title": "Asistent Project Manager – Construcții industriale",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-01T00:07:57.076Z",
+    "status": "scraped",
+    "tags": [
+      "management constructii",
+      "organizare santier"
+    ],
+    "matchPercentage": 80,
+    "reason": "Rol de asistent project manager în construcții industriale, cu sarcini relevante de management, bugete și organizare proiect."
+  },
+  {
+    "url": "https://www.erbasu.ro/job/inginer-structuri-analiza-si-integrare-tehnica",
+    "title": "INGINER STRUCTURI – ANALIZA SI INTEGRARE TEHNICA - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T14:31:25.635Z",
+    "status": "scraped",
+    "tags": [
+      "structuri beton",
+      "calcul rezistenta"
+    ],
+    "matchPercentage": 78,
+    "reason": "Proiectarea structurilor de rezistență se aliniază direct cu calculul structural și modelarea, la nivel mid."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
+    "title": "Inginer Constructii Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Piatra-Neamt",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:38:19Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "devize"
+    ],
+    "matchPercentage": 78,
+    "reason": "Pozitie de inginer constructii civile cu responsabilitati tehnice de executie si urmarire pe santier."
+  },
+  {
+    "url": "https://kellergeotehnica.ro/cariere/roluri/inginerie",
+    "title": "Inginerie",
+    "company": "KELLER GEOTEHNICA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "geotehnică",
+      "fundații"
+    ],
+    "matchPercentage": 75,
+    "reason": "Poziție de inginerie geotehnică cu proiectare, calcule și asistență tehnică, relevantă pentru fundații și geotehnică."
+  },
+  {
+    "url": "https://www.kellergeotehnica.ro/cariere/roluri/inginerie",
+    "title": "Inginerie",
+    "company": "KELLER GEOTEHNICA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "geotehnică",
+      "fundații"
+    ],
+    "matchPercentage": 75,
+    "reason": "Poziție de inginerie geotehnică cu proiectare, calcule și asistență tehnică, relevantă pentru fundații și geotehnică."
+  },
+  {
+    "url": "https://www.erbasu.ro/job/inginer-de-cantitati",
+    "title": "INGINER DE CANTITATI - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T14:31:25.635Z",
+    "status": "scraped",
+    "tags": [
+      "devize",
+      "management constructii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Estimarea cantităților și devizelor folosește direct cunoștințele de construcții și management, la un nivel adecvat."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
+    "title": "Inginer Calitate Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:38:19Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "materiale constructii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de inginer calitate in constructii civile, cu activitati tehnice de santier potrivite unui absolvent."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
+    "title": "Inginer Calitate Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:38:19Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "materiale constructii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de inginer calitate in constructii civile, cu activitati tehnice de santier potrivite unui absolvent."
   },
   {
     "url": "https://elipsoid.ro/all-careers/tehnician-topograf",
@@ -102,10 +278,45 @@
     "status": "scraped",
     "tags": [
       "topografie",
-      "masuratori teren"
+      "măsurători teren"
     ],
-    "matchPercentage": 85,
-    "reason": "Post de tehnician topograf care folosește direct competențele de topografie și măsurători teren, deschis și candidaților cu dorință de dezvoltare."
+    "matchPercentage": 70,
+    "reason": "Post de tehnician topograf relevant pentru competențele de topografie și măsurători teren, dar descrierea este sumarǎ."
+  },
+  {
+    "url": "https://www.erbasu.ro/job/specialist-cost-control-constructii",
+    "title": "Specialist cost control - constructii - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T14:31:25.635Z",
+    "status": "scraped",
+    "tags": [
+      "devize",
+      "management proiecte"
+    ],
+    "matchPercentage": 66,
+    "reason": "Controlul costurilor în construcții se bazează pe devize și management de proiect, cu nivel compatibil."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
+    "title": "DESENATOR TEHNIC",
+    "company": "ARHIMAR SERV SRL",
+    "location": [
+      "Baia Mare",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.915Z",
+    "status": "scraped",
+    "tags": [
+      "desen tehnic",
+      "CAD"
+    ],
+    "matchPercentage": 65,
+    "reason": "Desenator tehnic entry-level care foloseste desenul tehnic si CAD, potrivire partiala."
   },
   {
     "url": "https://viarom.ro/job/topograf-agentia-iasi",
@@ -120,294 +331,27 @@
     "status": "scraped",
     "tags": [
       "topografie",
-      "infrastructuri"
-    ],
-    "matchPercentage": 84,
-    "reason": "Post de topograf în infrastructură rutieră, direct relevant pentru competențele de topografie și măsurători de teren."
-  },
-  {
-    "url": "https://kellergeotehnica.ro/cariere/roluri/inginerie",
-    "title": "Inginerie",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "geotehnica",
-      "fundatii"
-    ],
-    "matchPercentage": 83,
-    "reason": "Inginerie geotehnică cu proiectare și asistență pe șantier, potrivită competențelor de geotehnică și fundații."
-  },
-  {
-    "url": "https://www.kellergeotehnica.ro/cariere/roluri/inginerie",
-    "title": "Inginerie",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "geotehnica",
-      "fundatii"
-    ],
-    "matchPercentage": 83,
-    "reason": "Inginerie geotehnică cu proiectare și asistență pe șantier, potrivită competențelor de geotehnică și fundații."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
-    "title": "Inginer Constructii Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Piatra-Neamt",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "constructii civile",
-      "executie lucrari"
-    ],
-    "matchPercentage": 80,
-    "reason": "Urmarirea executiei lucrarilor civile foloseste direct competentele de tehnologia si organizarea santierelor."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
-    "title": "Inginer Constructii Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "constructii civile",
-      "executie lucrari"
-    ],
-    "matchPercentage": 80,
-    "reason": "Urmarirea executiei lucrarilor civile foloseste direct competentele de tehnologia si organizarea santierelor."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-1-post-inginer-serviciul-tehnic-productie-arges-10-12-2026",
-    "title": "SSRH Curtea de Arges – Concurs extern 1 post Inginer Serviciul Tehnic Productie Arges 10.12.2026",
-    "company": "HIDROSERV SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T00:07:57.072Z",
-    "status": "scraped",
-    "tags": [
-      "hidrotehnica",
-      "exploatare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer in serviciul tehnic de productie la o companie de gospodarire a apelor, domeniu hidrotehnic direct."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-cluj-concurs-extern-1-post-inginer-1-post-electrician-25-11-2026",
-    "title": "SSRH Cluj – Concurs extern 1 post inginer 1 post electrician 25.11.2026",
-    "company": "HIDROSERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T00:07:57.072Z",
-    "status": "scraped",
-    "tags": [
-      "hidrotehnica",
-      "constructii"
-    ],
-    "matchPercentage": 75,
-    "reason": "Post de inginer la o companie de apa si canalizare, relevant pentru infrastructuri hidrotehnice."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/asistent-project-manager-constructii-industriale-bucuresti",
-    "title": "Asistent Project Manager – Construcții industriale",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T00:07:57.076Z",
-    "status": "scraped",
-    "tags": [
-      "management proiecte",
-      "constructii"
-    ],
-    "matchPercentage": 74,
-    "reason": "Asistent manager de proiect pentru constructii industriale, foloseste managementul proiectelor si avizele."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "calitate constructii",
-      "materiale"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginer calitate in constructii civile, foloseste cunostinte de materiale si control al lucrarilor."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "calitate constructii",
-      "materiale"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginer calitate constructii civile, potrivire pe controlul calitatii si inspectii de santier."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
-    "title": "Inginer Calitate Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "calitate",
-      "constructii"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginer calitate constructii, relevant pentru tehnologia si controlul lucrarilor civile."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
-    "title": "Inginer Calitate Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:49Z",
-    "status": "scraped",
-    "tags": [
-      "executie lucrari",
-      "control calitate"
-    ],
-    "matchPercentage": 72,
-    "reason": "Inginer calitate in constructii civile, foloseste cunostinte de executie si control al lucrarilor, nivel potrivit pentru absolvent."
-  },
-  {
-    "url": "https://graphein.ro/careers/post-deschis-inginer-geodez",
-    "title": "Post Deschis: Inginer Geodez",
-    "company": "GRAPHEIN INTERNATIONAL S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T05:37:14.206Z",
-    "status": "scraped",
-    "tags": [
-      "topografie",
-      "cadastru"
-    ],
-    "matchPercentage": 68,
-    "reason": "Post de inginer geodez care foloseste direct competentele de topografie si cadastru, desi descrierea este vaga."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-rm-valcea-concurs-extern-1-post-inginer-pram-12-11-2026",
-    "title": "SSRH Rm. Valcea – Concurs extern, 1 post inginer PRAM 12.11.2026",
-    "company": "HIDROSERV SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-01T00:07:57.072Z",
-    "status": "scraped",
-    "tags": [
-      "gospodarirea apelor",
-      "hidrotehnica"
-    ],
-    "matchPercentage": 68,
-    "reason": "Inginer PRAM in cadrul operatorului de apa, potrivire partiala pe gospodarirea apelor."
-  },
-  {
-    "url": "https://kellergeotehnica.ro/cariere/roluri/echipe-de-teren",
-    "title": "Echipe de teren",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "organizarea santierelor",
-      "supervizare"
+      "infrastructură"
     ],
     "matchPercentage": 65,
-    "reason": "Echipă de teren cu citirea planurilor, inspectarea lucrărilor și raportare, relevantă parțial pentru organizarea șantierelor."
+    "reason": "Rol de topograf în infrastructură rutieră, relevant pentru topografie, însă descrierea postului este foarte limitată."
   },
   {
-    "url": "https://www.kellergeotehnica.ro/cariere/roluri/echipe-de-teren",
-    "title": "Echipe de teren",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "organizarea santierelor",
-      "supervizare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Echipă de teren cu citirea planurilor, inspectarea lucrărilor și raportare, relevantă parțial pentru organizarea șantierelor."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/i85JQZTNPQ",
-    "title": "Project Controller (Constructii)",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TZGZ8dG1Gv",
+    "title": "Maistru Constructii",
     "company": "ELECTROGRUP SA",
     "location": [
-      "Cluj-Napoca",
+      "Medgidia",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T23:35:49Z",
+    "date": "2026-12-02T01:38:19Z",
     "status": "scraped",
     "tags": [
-      "management constructii",
-      "devize"
+      "organizare santier",
+      "management constructii"
     ],
-    "matchPercentage": 62,
-    "reason": "Verificarea devizelor si situatiilor de lucrari foloseste partial competentele de management in constructii si devize."
+    "matchPercentage": 60,
+    "reason": "Maistru constructii cu urmarirea executiei, calitatii si situatiilor de lucrari, potrivire partiala de santier."
   }
 ]

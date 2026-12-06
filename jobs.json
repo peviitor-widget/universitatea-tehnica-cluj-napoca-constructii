@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
       "beton armat",
       "proiectarea fundatiilor"
     ],
-    "matchPercentage": 90,
-    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare, potrivire directa."
+    "matchPercentage": 86,
+    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor, potrivire directa pe proiectare structurala."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
@@ -26,102 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
       "beton armat",
       "proiectarea fundatiilor"
     ],
-    "matchPercentage": 90,
-    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare, potrivire directa."
-  },
-  {
-    "url": "https://saidel.ro/cariere/inginer-proiectare-geotehnica-si-sau-structuri",
-    "title": "Inginer proiectare geotehnică și/sau structuri",
-    "company": "SAIDEL ENGINEERING S.A.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.890Z",
-    "status": "scraped",
-    "tags": [
-      "geotehnica",
-      "fundatii"
-    ],
-    "matchPercentage": 88,
-    "reason": "Proiectare geotehnică, fundații speciale și structuri, folosind direct competențele de geotehnică și structuri."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "materiale constructii",
-      "tehnologia santierelor"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer de calitate în construcții civile, cu verificări, măsurători și controlul materialelor, direct relevant."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "materiale constructii",
-      "tehnologia santierelor"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer de calitate în construcții civile, cu verificări, măsurători și controlul materialelor, direct relevant."
-  },
-  {
-    "url": "https://tadeco.ro/cariere/coordonator-proiectare-inginer-proiectant",
-    "title": "Coordonator proiectare/Inginer proiectant",
-    "company": "TADECO CONSULTING S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.921Z",
-    "status": "scraped",
-    "tags": [
-      "apeducte canalizari",
-      "proiectare"
-    ],
-    "matchPercentage": 85,
-    "reason": "Proiectare în alimentări cu apă și canalizări, domeniu direct relevant și nivel de inginer proiectant accesibil."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/inginer-structuri-analiza-si-integrare-tehnica",
-    "title": "INGINER STRUCTURI – ANALIZA SI INTEGRARE TEHNICA - Construcții Erbașu",
-    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.075Z",
-    "status": "scraped",
-    "tags": [
-      "structuri beton",
-      "calcul rezistenta"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer structurist cu proiectarea structurilor de rezistență, domeniu direct relevant la nivel mid."
+    "matchPercentage": 86,
+    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor, potrivire directa pe proiectare structurala."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
@@ -132,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "constructii civile",
-      "organizarea santierelor"
+      "organizarea santierelor",
+      "management constructii"
     ],
-    "matchPercentage": 80,
-    "reason": "Inginer constructii civile pe santier, foloseste direct competentele tehnice de executie si organizare."
+    "matchPercentage": 74,
+    "reason": "Inginer constructii civile cu sarcini de verificare proiecte, urmarire executie si situatii de lucrari, direct pe competentele de organizare santier."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
@@ -150,32 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "constructii civile",
-      "organizarea santierelor"
+      "organizarea santierelor",
+      "management constructii"
     ],
-    "matchPercentage": 80,
-    "reason": "Inginer constructii civile pe santier, foloseste direct competentele tehnice de executie si organizare."
-  },
-  {
-    "url": "https://kellergeotehnica.ro/cariere/roluri/inginerie",
-    "title": "Inginerie",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.950Z",
-    "status": "scraped",
-    "tags": [
-      "geotehnica",
-      "proiectare"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginerie geotehnică cu proiectare și asistență tehnică pe șantier, relevant pentru fundații și geotehnică."
+    "matchPercentage": 74,
+    "reason": "Inginer constructii civile cu sarcini de verificare proiecte, urmarire executie si situatii de lucrari, direct pe competentele de organizare santier."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
@@ -186,14 +80,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
-      "materiale de constructii",
-      "tehnologia santierelor"
+      "organizare santier",
+      "materiale constructii"
     ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate in constructii civile, potrivit competentelor de materiale si tehnologia santierelor."
+    "matchPercentage": 72,
+    "reason": "Rol de inginer calitate în construcții, aliniat cu controlul execuției și standardelor tehnice, cu nivel neprecizat dar ne-senior."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
@@ -204,121 +98,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "materiale de constructii",
-      "tehnologia santierelor"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate in constructii civile, potrivit competentelor de materiale si tehnologia santierelor."
-  },
-  {
-    "url": "https://elipsoid.ro/all-careers/tehnician-topograf",
-    "title": "Tehnician topograf",
-    "company": "ELIPSOID SRL",
-    "location": [
-      "Galați",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.961Z",
-    "status": "scraped",
-    "tags": [
-      "topografie",
-      "cadastru"
-    ],
-    "matchPercentage": 75,
-    "reason": "Lucru de topografie și geodezie, potrivit competențelor de topografie și cadastru la nivel de tehnician."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/i85JQZTNPQ",
-    "title": "Project Controller (Constructii)",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "management in constructii",
-      "devize"
-    ],
-    "matchPercentage": 70,
-    "reason": "Project controller in constructii cu devize si situatii de lucrari, potrivire partiala pe management."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/gXFZteuUSi",
-    "title": "Maistru Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "tehnologia santierelor",
-      "management in constructii"
-    ],
-    "matchPercentage": 66,
-    "reason": "Maistru constructii cu supervizare de santier, relevant dar nivel posibil peste entry-level."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TZGZ8dG1Gv",
-    "title": "Maistru Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Medgidia",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T14:30:16Z",
-    "status": "scraped",
-    "tags": [
-      "tehnologia santierelor",
-      "management in constructii"
-    ],
-    "matchPercentage": 66,
-    "reason": "Maistru constructii cu supervizare de santier, relevant dar nivel posibil peste entry-level."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
-    "title": "DESENATOR TEHNIC",
-    "company": "ARHIMAR SERV SRL",
-    "location": [
-      "Baia Mare",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.914Z",
-    "status": "scraped",
-    "tags": [
-      "desen tehnic",
-      "CAD"
-    ],
-    "matchPercentage": 62,
-    "reason": "Post de desenator tehnic care folosește direct desenul tehnic și CAD."
-  },
-  {
-    "url": "https://kellergeotehnica.ro/cariere/roluri/echipe-de-teren",
-    "title": "Echipe de teren",
-    "company": "KELLER GEOTEHNICA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.950Z",
+    "date": "2026-12-05T15:21:22Z",
     "status": "scraped",
     "tags": [
       "organizare santier",
-      "lucrari geotehnice"
+      "materiale constructii"
     ],
-    "matchPercentage": 62,
-    "reason": "Muncă de teren pe lucrări geotehnice cu citirea planurilor și inspecție, parțial relevantă la nivel entry."
+    "matchPercentage": 72,
+    "reason": "Rol de inginer calitate în construcții, aliniat cu controlul execuției și standardelor tehnice, cu nivel neprecizat dar ne-senior."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
+    "title": "Inginer Calitate Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:21:22Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "materiale constructii"
+    ],
+    "matchPercentage": 70,
+    "reason": "Rol de inginer calitate în construcții civile, relevant pentru verificarea execuției și documentației tehnice, cu nivel neprecizat dar ne-senior."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
+    "title": "Inginer Calitate Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:21:22Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "materiale constructii"
+    ],
+    "matchPercentage": 70,
+    "reason": "Rol de inginer calitate în construcții civile, relevant pentru verificarea execuției și documentației tehnice, cu nivel neprecizat dar ne-senior."
+  },
+  {
+    "url": "https://cauta.ro/locuri-de-munca/anunt/tehnician-devizier-oradea-bihor-3205922",
+    "title": "Tehnician devizier",
+    "company": "NETPRO SRL",
+    "location": [
+      "MUNICIPIUL ORADEA",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T14:59:25Z",
+    "status": "scraped",
+    "tags": [
+      "devize",
+      "management constructii"
+    ],
+    "matchPercentage": 65,
+    "reason": "Tehnician devizier in constructii, nivel entry care foloseste partial competentele de devize si management."
   }
 ]

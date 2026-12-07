@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "beton armat",
-      "proiectarea fundatiilor"
+      "Beton armat",
+      "Fundații"
     ],
-    "matchPercentage": 86,
-    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor, potrivire directa pe proiectare structurala."
+    "matchPercentage": 92,
+    "reason": "Proiectare de fundații și structuri din beton armat, direct aliniată competențelor de calcul și proiectare structurală."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
@@ -26,14 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "beton armat",
-      "proiectarea fundatiilor"
+      "Beton armat",
+      "Fundații"
     ],
-    "matchPercentage": 86,
-    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor, potrivire directa pe proiectare structurala."
+    "matchPercentage": 92,
+    "reason": "Proiectare de fundații și structuri din beton armat, direct aliniată competențelor de calcul și proiectare structurală."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
@@ -44,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "organizarea santierelor",
-      "management constructii"
+      "Organizare șantier",
+      "Construcții civile"
     ],
-    "matchPercentage": 74,
-    "reason": "Inginer constructii civile cu sarcini de verificare proiecte, urmarire executie si situatii de lucrari, direct pe competentele de organizare santier."
+    "matchPercentage": 75,
+    "reason": "Rol de inginer construcții civile pe șantier, relevant tehnic, dar nivelul de experiență nu este specificat."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
@@ -62,50 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "organizarea santierelor",
-      "management constructii"
+      "Organizare șantier",
+      "Construcții civile"
     ],
-    "matchPercentage": 74,
-    "reason": "Inginer constructii civile cu sarcini de verificare proiecte, urmarire executie si situatii de lucrari, direct pe competentele de organizare santier."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
-    "title": "Inginer Calitate Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:21:22Z",
-    "status": "scraped",
-    "tags": [
-      "organizare santier",
-      "materiale constructii"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de inginer calitate în construcții, aliniat cu controlul execuției și standardelor tehnice, cu nivel neprecizat dar ne-senior."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
-    "title": "Inginer Calitate Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:21:22Z",
-    "status": "scraped",
-    "tags": [
-      "organizare santier",
-      "materiale constructii"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de inginer calitate în construcții, aliniat cu controlul execuției și standardelor tehnice, cu nivel neprecizat dar ne-senior."
+    "matchPercentage": 75,
+    "reason": "Rol de inginer construcții civile pe șantier, relevant tehnic, dar nivelul de experiență nu este specificat."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
@@ -116,14 +80,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
       "organizare santier",
-      "materiale constructii"
+      "testarea constructiilor"
     ],
-    "matchPercentage": 70,
-    "reason": "Rol de inginer calitate în construcții civile, relevant pentru verificarea execuției și documentației tehnice, cu nivel neprecizat dar ne-senior."
+    "matchPercentage": 72,
+    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
@@ -134,31 +98,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:21:22Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
       "organizare santier",
-      "materiale constructii"
+      "testarea constructiilor"
     ],
-    "matchPercentage": 70,
-    "reason": "Rol de inginer calitate în construcții civile, relevant pentru verificarea execuției și documentației tehnice, cu nivel neprecizat dar ne-senior."
+    "matchPercentage": 72,
+    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
   },
   {
-    "url": "https://cauta.ro/locuri-de-munca/anunt/tehnician-devizier-oradea-bihor-3205922",
-    "title": "Tehnician devizier",
-    "company": "NETPRO SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
+    "title": "Inginer Calitate Constructii",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "MUNICIPIUL ORADEA",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T14:59:25Z",
+    "date": "2026-12-06T15:24:37Z",
     "status": "scraped",
     "tags": [
-      "devize",
-      "management constructii"
+      "organizare santier",
+      "testarea constructiilor"
     ],
-    "matchPercentage": 65,
-    "reason": "Tehnician devizier in constructii, nivel entry care foloseste partial competentele de devize si management."
+    "matchPercentage": 72,
+    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
+    "title": "Inginer Calitate Constructii",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:24:37Z",
+    "status": "scraped",
+    "tags": [
+      "organizare santier",
+      "testarea constructiilor"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/i85JQZTNPQ",
+    "title": "Project Controller (Constructii)",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:24:37Z",
+    "status": "scraped",
+    "tags": [
+      "Devize",
+      "Management construcții"
+    ],
+    "matchPercentage": 68,
+    "reason": "Implică devize, situații de lucrări și control tehnico-financiar, parțial relevant pentru managementul construcțiilor."
   }
 ]

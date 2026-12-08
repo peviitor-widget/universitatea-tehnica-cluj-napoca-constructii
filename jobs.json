@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
-    "title": "Inginer Proiectare Constructii",
-    "company": "ELECTROGRUP SA",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447043",
+    "title": "INGINER CONSTRUCTII HIDROTEHNICE",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
     "location": [
-      "Cluj-Napoca",
+      "MAGURELE",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:49:45Z",
     "status": "scraped",
     "tags": [
-      "Beton armat",
-      "Fundații"
+      "constructii hidrotehnice",
+      "hidrotehnica"
     ],
-    "matchPercentage": 92,
-    "reason": "Proiectare de fundații și structuri din beton armat, direct aliniată competențelor de calcul și proiectare structurală."
+    "matchPercentage": 90,
+    "reason": "Inginer construcții hidrotehnice, entry-level fără experiență, potrivire directă pe hidrotehnică."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
@@ -26,14 +26,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "Beton armat",
-      "Fundații"
+      "beton armat",
+      "fundații"
     ],
-    "matchPercentage": 92,
-    "reason": "Proiectare de fundații și structuri din beton armat, direct aliniată competențelor de calcul și proiectare structurală."
+    "matchPercentage": 90,
+    "reason": "Poziție de proiectare structuri și fundații din beton armat/metal, direct aliniată cu competențele de calcul structural și proiectare."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447047",
+    "title": "INGINER CONSTRUCTII CIVILE, INDUSTRIALE SI AGRICOLE",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:49:45Z",
+    "status": "scraped",
+    "tags": [
+      "inginerie civila",
+      "constructii civile"
+    ],
+    "matchPercentage": 85,
+    "reason": "Inginer construcții civile, industriale și agricole, entry-level fără experiență, potrivire directă pe inginerie civilă."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
@@ -44,14 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "Organizare șantier",
-      "Construcții civile"
+      "organizare șantier",
+      "devize"
     ],
-    "matchPercentage": 75,
-    "reason": "Rol de inginer construcții civile pe șantier, relevant tehnic, dar nivelul de experiență nu este specificat."
+    "matchPercentage": 82,
+    "reason": "Rol de inginer construcții civile cu responsabilități de șantier, documentație tehnică și urmărire execuție, potrivit profilului civil."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
@@ -62,50 +80,68 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "Organizare șantier",
-      "Construcții civile"
+      "organizare șantier",
+      "devize"
     ],
-    "matchPercentage": 75,
-    "reason": "Rol de inginer construcții civile pe șantier, relevant tehnic, dar nivelul de experiență nu este specificat."
+    "matchPercentage": 82,
+    "reason": "Rol de inginer construcții civile cu responsabilități de șantier, documentație tehnică și urmărire execuție, potrivit profilului civil."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
-    "title": "Inginer Calitate Civile",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447074",
+    "title": "TOPOGRAF",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:49:45Z",
+    "status": "scraped",
+    "tags": [
+      "topografie",
+      "masuratori teren"
+    ],
+    "matchPercentage": 82,
+    "reason": "Post de topograf fără experiență, folosește direct competențe de topografie și măsurători teren."
+  },
+  {
+    "url": "https://www.jobrapid.ro/locuri-de-munca/topograf-in-magurele-1732982.html",
+    "title": "Topograf",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "Măgurele",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-13T12:42:20Z",
+    "status": "scraped",
+    "tags": [
+      "topografie",
+      "masuratori teren"
+    ],
+    "matchPercentage": 82,
+    "reason": "Post de topograf fără experiență, folosește direct competențe de topografie și măsurători teren."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
+    "title": "Inginer Proiectare Constructii",
     "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "organizare santier",
-      "testarea constructiilor"
+      "beton armat",
+      "fundatii"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "organizare santier",
-      "testarea constructiilor"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
+    "matchPercentage": 78,
+    "reason": "Proiectare structuri beton armat și fundații, potrivită domeniului; nivelul de experiență nu este precizat."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
@@ -116,14 +152,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "organizare santier",
-      "testarea constructiilor"
+      "calitate constructii",
+      "management constructii"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
+    "matchPercentage": 76,
+    "reason": "Inginer calitate construcții, verifică standarde și documentație tehnică pe șantier civil."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
@@ -134,31 +170,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "organizare santier",
-      "testarea constructiilor"
+      "calitate constructii",
+      "management constructii"
     ],
-    "matchPercentage": 72,
-    "reason": "Rol de control calitate în construcții civile, relevant pentru execuție, materiale și verificări pe șantier."
+    "matchPercentage": 76,
+    "reason": "Inginer calitate construcții, controlul calității lucrărilor civile de la fundație la recepție."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/i85JQZTNPQ",
-    "title": "Project Controller (Constructii)",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
+    "title": "Inginer Calitate Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:47:08Z",
+    "status": "scraped",
+    "tags": [
+      "calitate constructii",
+      "materiale constructii"
+    ],
+    "matchPercentage": 74,
+    "reason": "Inginer calitate civile, verifică documentație tehnică și materiale pe șantier civil, potrivire parțială bună."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
+    "title": "Inginer Calitate Civile",
     "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "Devize",
-      "Management construcții"
+      "calitate constructii",
+      "materiale constructii"
     ],
-    "matchPercentage": 68,
-    "reason": "Implică devize, situații de lucrări și control tehnico-financiar, parțial relevant pentru managementul construcțiilor."
+    "matchPercentage": 74,
+    "reason": "Inginer calitate civile, inspectează și verifică lucrări de construcții civile, nivel accesibil."
   }
 ]

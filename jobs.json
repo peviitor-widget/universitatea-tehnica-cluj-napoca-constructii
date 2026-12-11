@@ -8,32 +8,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:17:03Z",
+    "date": "2026-12-10T22:11:41Z",
     "status": "scraped",
     "tags": [
-      "constructii hidrotehnice",
-      "hidraulica"
+      "hidrotehnica",
+      "amenajari hidrotehnice"
     ],
     "matchPercentage": 90,
-    "reason": "Inginer constructii hidrotehnice fara experienta, potrivire directa pe competentele de hidrotehnica."
+    "reason": "Inginer constructii hidrotehnice fara experienta, potrivire directa cu specializarea de hidrotehnica si amenajari."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/7LMwg2NYRW",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
     "title": "Inginer Proiectare Constructii",
     "company": "ELECTROGRUP SA",
     "location": [
-      "Bucuresti",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:14:00Z",
+    "date": "2026-12-10T22:09:54Z",
     "status": "scraped",
     "tags": [
       "beton armat",
-      "proiectarea fundatiilor"
+      "fundatii"
     ],
     "matchPercentage": 88,
-    "reason": "Proiectare fundatii si structuri din beton armat cu calcul si dimensionare conform normativelor, potrivire directa cu competentele de proiectare structurala."
+    "reason": "Proiectare fundații și structuri din beton armat/metal cu calcule și detalii de execuție, direct pe competențele tale."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447047",
+    "title": "INGINER CONSTRUCTII CIVILE, INDUSTRIALE SI AGRICOLE",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:11:41Z",
+    "status": "scraped",
+    "tags": [
+      "constructii civile",
+      "structuri"
+    ],
+    "matchPercentage": 82,
+    "reason": "Pozitie entry-level de inginer constructii civile, industriale si agricole, direct pe competentele tale structurale si de constructii."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3447074",
@@ -44,14 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:17:03Z",
+    "date": "2026-12-10T22:11:41Z",
     "status": "scraped",
     "tags": [
       "topografie",
-      "cadastru"
+      "masuratori teren"
     ],
-    "matchPercentage": 86,
-    "reason": "Pozitie de topograf fara experienta, potrivire directa cu masuratori teren si lucrari topografice."
+    "matchPercentage": 78,
+    "reason": "Post de topograf fără experiență, folosește direct competențele de topografie și măsurători teren."
   },
   {
     "url": "https://www.jobrapid.ro/locuri-de-munca/topograf-in-magurele-1732982.html",
@@ -66,118 +84,10 @@
     "status": "scraped",
     "tags": [
       "topografie",
-      "cadastru"
-    ],
-    "matchPercentage": 86,
-    "reason": "Pozitie de topograf fara experienta, potrivire directa cu masuratori teren si lucrari topografice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447047",
-    "title": "INGINER CONSTRUCTII CIVILE, INDUSTRIALE SI AGRICOLE",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
-    "location": [
-      "MAGURELE",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:17:03Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie civila",
-      "proiectare"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer constructii civile, industriale si agricole fara experienta, potrivire directa pe domeniu si nivel."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv",
-    "title": "Inginer Proiectare Constructii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "beton armat",
-      "fundatii"
-    ],
-    "matchPercentage": 82,
-    "reason": "Proiectare de fundatii si structuri din beton armat/metal, potrivire directa; nivelul nu e specificat ca senior."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz",
-    "title": "Inginer Constructii Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "management constructii",
-      "organizarea santierelor"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer constructii civile care urmareste executia pe santier si soluții constructive, folosind direct competentele de organizare a santierelor si management in constructii."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/VU1Kxl4KWU",
-    "title": "Inginer Constructii Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Piatra-Neamt",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "management constructii",
-      "organizarea santierelor"
-    ],
-    "matchPercentage": 80,
-    "reason": "Același rol de inginer constructii civile cu supervizare santier si soluții constructive, potrivit nivelului entry/mid."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "calitate constructii",
-      "materiale constructii"
+      "masuratori teren"
     ],
     "matchPercentage": 78,
-    "reason": "Inginer calitate civile cu inspectii si verificari tehnice de santier, potrivire partiala pe constructii."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
-    "title": "Inginer Calitate Civile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "calitate constructii",
-      "materiale constructii"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate civile cu inspectii si verificari tehnice de santier, potrivire partiala pe constructii."
+    "reason": "Post de topograf fără experiență, folosește direct competențele de topografie și măsurători teren."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/TCgDBFKiug",
@@ -188,14 +98,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:14:00Z",
+    "date": "2026-12-10T22:09:54Z",
     "status": "scraped",
     "tags": [
       "calitate constructii",
       "tehnologia santierelor"
     ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate constructii cu controlul executiei si documentatie tehnica, potrivire partiala."
+    "matchPercentage": 73,
+    "reason": "Inginer calitate constructii, de la fundatie la receptie, potrivit unui absolvent de constructii la nivel de inceput."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/NY1Dog08wH",
@@ -206,14 +116,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:14:00Z",
+    "date": "2026-12-10T22:09:54Z",
     "status": "scraped",
     "tags": [
       "calitate constructii",
-      "tehnologia santierelor"
+      "materiale constructii"
     ],
-    "matchPercentage": 78,
-    "reason": "Inginer calitate constructii cu controlul executiei si documentatie tehnica, potrivire partiala."
+    "matchPercentage": 73,
+    "reason": "Inginer calitate constructii entry-level, cu verificare tehnica si trasabilitatea materialelor pe santier."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k",
+    "title": "Inginer Calitate Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:09:54Z",
+    "status": "scraped",
+    "tags": [
+      "calitate constructii",
+      "materiale constructii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Inginer calitate civile entry-level, cu verificarea documentatiei tehnice si a materialelor pe santier civil."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb",
+    "title": "Inginer Calitate Civile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:09:54Z",
+    "status": "scraped",
+    "tags": [
+      "calitate constructii",
+      "materiale constructii"
+    ],
+    "matchPercentage": 72,
+    "reason": "Inginer calitate civile entry-level, relevant prin controlul calitatii lucrarilor si documentatiei tehnice de constructii."
   },
   {
     "url": "https://www.jobrapid.ro/locuri-de-munca/desenator-tehnic-in-alba-iulia-1738927.html",
@@ -224,49 +170,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:56:13.921Z",
+    "date": "2026-12-10T21:56:39.413Z",
     "status": "scraped",
     "tags": [
       "desen tehnic",
       "CAD"
     ],
-    "matchPercentage": 65,
-    "reason": "Desenator tehnic entry-level fara experienta, relevant pentru desen tehnic dar domeniul arhitectural e doar partial aliniat."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb",
-    "title": "Inginer Ofertare Energetic",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "devize",
-      "management constructii"
-    ],
-    "matchPercentage": 64,
-    "reason": "Inginer ofertare cu devize si solutii tehnice pentru licitatii, potrivire partiala pe management si devize."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/IWatG3gVPA",
-    "title": "Inginer Ofertare Energetic",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "devize",
-      "management constructii"
-    ],
-    "matchPercentage": 64,
-    "reason": "Inginer ofertare cu devize si solutii tehnice pentru licitatii, potrivire partiala pe management si devize."
+    "matchPercentage": 63,
+    "reason": "Desenare tehnică în birou de arhitectură, folosește CAD/desen tehnic, dar rol entry de nivel liceal."
   }
 ]
